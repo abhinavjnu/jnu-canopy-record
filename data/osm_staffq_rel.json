@@ -1,0 +1,78 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-28T20:27:38Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "relation",
+  "id": 20160869,
+  "bounds": {
+    "minlat": 28.5500327,
+    "minlon": 77.1690429,
+    "maxlat": 28.5507013,
+    "maxlon": 77.1696825
+  },
+  "members": [
+    {
+      "type": "way",
+      "ref": 340393778,
+      "role": "outer",
+      "geometry": [
+         { "lat": 28.5502931, "lon": 77.1691730 },
+         { "lat": 28.5501399, "lon": 77.1690429 },
+         { "lat": 28.5501034, "lon": 77.1691046 },
+         { "lat": 28.5500751, "lon": 77.1690791 },
+         { "lat": 28.5500445, "lon": 77.1691354 },
+         { "lat": 28.5500728, "lon": 77.1691569 },
+         { "lat": 28.5500327, "lon": 77.1692266 },
+         { "lat": 28.5501929, "lon": 77.1693513 },
+         { "lat": 28.5502931, "lon": 77.1691730 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 340393757,
+      "role": "outer",
+      "geometry": [
+         { "lat": 28.5504945, "lon": 77.1693406 },
+         { "lat": 28.5503413, "lon": 77.1692105 },
+         { "lat": 28.5503048, "lon": 77.1692722 },
+         { "lat": 28.5502765, "lon": 77.1692467 },
+         { "lat": 28.5502459, "lon": 77.1693030 },
+         { "lat": 28.5502742, "lon": 77.1693245 },
+         { "lat": 28.5502341, "lon": 77.1693942 },
+         { "lat": 28.5503943, "lon": 77.1695189 },
+         { "lat": 28.5504945, "lon": 77.1693406 }
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 340393730,
+      "role": "outer",
+      "geometry": [
+         { "lat": 28.5507013, "lon": 77.1695042 },
+         { "lat": 28.5505481, "lon": 77.1693741 },
+         { "lat": 28.5505116, "lon": 77.1694358 },
+         { "lat": 28.5504833, "lon": 77.1694103 },
+         { "lat": 28.5504527, "lon": 77.1694666 },
+         { "lat": 28.5504810, "lon": 77.1694881 },
+         { "lat": 28.5504409, "lon": 77.1695578 },
+         { "lat": 28.5506011, "lon": 77.1696825 },
+         { "lat": 28.5507013, "lon": 77.1695042 }
+      ]
+    }
+  ],
+  "tags": {
+    "addr:postcode": "110067",
+    "building": "residential",
+    "name": "Staff Quarters, JNU",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

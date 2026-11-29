@@ -1,0 +1,928 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-28T20:18:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 566993158,
+  "lat": 28.5461287,
+  "lon": 77.1656102,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Godavari Bus Stop",
+    "operator": "DTC",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 566993162,
+  "lat": 28.5343811,
+  "lon": 77.1698426,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Poorvanchal Hostel",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 566993164,
+  "lat": 28.5493627,
+  "lon": 77.1682489,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "name": "JNU Quarters / Ganga Hostel Bus Stop",
+    "operator": "DTC",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3476229966,
+  "lat": 28.5459520,
+  "lon": 77.1656263,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Godavari Bus Stop",
+    "operator": "DTC",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3635907906,
+  "lat": 28.5459401,
+  "lon": 77.1833417,
+  "tags": {
+    "check_date": "2026-07-09",
+    "name": "Nalanda Hostel",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
+  "id": 4728751795,
+  "lat": 28.5438211,
+  "lon": 77.1678798,
+  "tags": {
+    "man_made": "water_tower",
+    "name": "Water Tank"
+  }
+},
+{
+  "type": "node",
+  "id": 4728751796,
+  "lat": 28.5380687,
+  "lon": 77.1631194,
+  "tags": {
+    "man_made": "water_tower",
+    "name": "Water Tank?"
+  }
+},
+{
+  "type": "node",
+  "id": 5246568790,
+  "lat": 28.5498640,
+  "lon": 77.1849659,
+  "tags": {
+    "access": "permissive",
+    "access:conditional": "Mo-Su 5:00-23:00",
+    "barrier": "gate",
+    "loc_name": "Hostel Gate",
+    "name": "IIT Delhi Hostel Gate",
+    "ref": "5"
+  }
+},
+{
+  "type": "node",
+  "id": 6447240233,
+  "lat": 28.5263966,
+  "lon": 77.1528343,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Masoodpur market"
+  }
+},
+{
+  "type": "node",
+  "id": 6961366602,
+  "lat": 28.5515445,
+  "lon": 77.1847774,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "IIT Hostel",
+    "public_transport": "platform",
+    "route_ref": "448;615;615A",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6961366603,
+  "lat": 28.5517260,
+  "lon": 77.1846044,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "IIT Hostel",
+    "public_transport": "platform",
+    "route_ref": "448;615;615A",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10266667809,
+  "lat": 28.5459516,
+  "lon": 77.1662223,
+  "tags": {
+    "internet_access": "wlan",
+    "name": "Periyar Hostel",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
+  "id": 10266667909,
+  "lat": 28.5447835,
+  "lon": 77.1658856,
+  "tags": {
+    "internet_access": "wlan",
+    "name": "Godawari Hostel",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
+  "id": 10266668009,
+  "lat": 28.5451286,
+  "lon": 77.1668574,
+  "tags": {
+    "internet_access": "wlan",
+    "name": "Kaveri Hostel",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
+  "id": 10749937681,
+  "lat": 28.5584807,
+  "lon": 77.1665398,
+  "tags": {
+    "name": "Wells & water system",
+    "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 11242142953,
+  "lat": 28.5486524,
+  "lon": 77.1671270,
+  "tags": {
+    "check_date": "2023-10-06",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "KC Book Store",
+    "opening_hours": "Mo-Fr 11:00-20:00; Sa-Su off",
+    "payment:debit_cards": "yes",
+    "payment:google_pay": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "shop": "books"
+  }
+},
+{
+  "type": "node",
+  "id": 11242142954,
+  "lat": 28.5484711,
+  "lon": 77.1671384,
+  "tags": {
+    "check_date": "2023-10-06",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "KC Laundary Service",
+    "opening_hours": "Mo-Fr 11:00-20:00; Sa-Su off",
+    "payment:debit_cards": "yes",
+    "payment:google_pay": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "self_service": "yes",
+    "shop": "laundry"
+  }
+},
+{
+  "type": "node",
+  "id": 11242142958,
+  "lat": 28.5486086,
+  "lon": 77.1670103,
+  "tags": {
+    "amenity": "pharmacy",
+    "check_date": "2023-10-06",
+    "healthcare": "pharmacy",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "KC Pharmacy",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa-Su off",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11242142959,
+  "lat": 28.5486392,
+  "lon": 77.1670454,
+  "tags": {
+    "check_date": "2023-10-06",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "KC Tailor",
+    "opening_hours": "Mo-Fr 11:00-20:00; Sa-Su off",
+    "payment:debit_cards": "yes",
+    "payment:google_pay": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "shop": "tailor"
+  }
+},
+{
+  "type": "node",
+  "id": 11242142961,
+  "lat": 28.5450167,
+  "lon": 77.1664986,
+  "tags": {
+    "check_date": "2023-10-06",
+    "name": "Godavari Laundary Service",
+    "opening_hours": "Mo-Fr 09:00-22:00",
+    "payment:google_pay": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "shop": "laundry"
+  }
+},
+{
+  "type": "node",
+  "id": 11242142962,
+  "lat": 28.5450618,
+  "lon": 77.1665492,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2023-10-06",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Godavari Cafe",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa-Su off",
+    "outdoor_seating": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11242142970,
+  "lat": 28.5450591,
+  "lon": 77.1632764,
+  "tags": {
+    "check_date": "2023-10-06",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Tapti Laundary Service",
+    "opening_hours": "Mo-Fr 11:00-21:00",
+    "payment:google_pay": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "shop": "laundry"
+  }
+},
+{
+  "type": "node",
+  "id": 11242142972,
+  "lat": 28.5334719,
+  "lon": 77.1692917,
+  "tags": {
+    "check_date": "2023-10-06",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "bharmputra hostel",
+    "opening_hours": "24/7",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "node",
+  "id": 12851629041,
+  "lat": 28.5416723,
+  "lon": 77.1609499,
+  "tags": {
+    "name": "Barak Hostel",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 31565383,
+  "center": {
+    "lat": 28.5396590,
+    "lon": 77.1849309
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Administrative Block"
+  }
+},
+{
+  "type": "way",
+  "id": 265014475,
+  "center": {
+    "lat": 28.5567351,
+    "lon": 77.1733629
+  },
+  "tags": {
+    "landuse": "retail",
+    "name": "Rama Market"
+  }
+},
+{
+  "type": "way",
+  "id": 340381152,
+  "center": {
+    "lat": 28.5515037,
+    "lon": 77.1738373
+  },
+  "tags": {
+    "addr:city": "Delhi",
+    "addr:postcode": "110067",
+    "addr:street": "Street E, Munirka DDA Flats",
+    "building": "commercial",
+    "building:levels": "1",
+    "name": "E Block Market, DDA Munirka"
+  }
+},
+{
+  "type": "way",
+  "id": 340381205,
+  "center": {
+    "lat": 28.5515697,
+    "lon": 77.1738172
+  },
+  "tags": {
+    "addr:city": "Delhi",
+    "addr:postcode": "110067",
+    "addr:street": "Street E, Munirka DDA Flats",
+    "building": "yes",
+    "name": "Moonlight Sweets, E Block Market, DDA Munirka",
+    "shop": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 340391149,
+  "center": {
+    "lat": 28.5483416,
+    "lon": 77.1683556
+  },
+  "tags": {
+    "addr:postcode": "110067",
+    "addr:street": "Jawaharlal Nehru University",
+    "building": "yes",
+    "ele": "3",
+    "name": "Sutlej Hostel (Men's)",
+    "operator": "Jawaharlal Nehru University",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 340394166,
+  "center": {
+    "lat": 28.5482662,
+    "lon": 77.1694371
+  },
+  "tags": {
+    "building": "yes",
+    "ele": "3",
+    "name": "Jhelum Hostel (Men's)",
+    "operator": "Jawaharlal Nehru University",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 340396449,
+  "center": {
+    "lat": 28.5487257,
+    "lon": 77.1664223
+  },
+  "tags": {
+    "amenity": "theatre",
+    "name": "KC Open Air Theater",
+    "operator": "Jawaharlal Nehru University"
+  }
+},
+{
+  "type": "way",
+  "id": 340397408,
+  "center": {
+    "lat": 28.5485314,
+    "lon": 77.1670613
+  },
+  "tags": {
+    "landuse": "commercial",
+    "name": "KC Market"
+  }
+},
+{
+  "type": "way",
+  "id": 340398416,
+  "center": {
+    "lat": 28.5472054,
+    "lon": 77.1700667
+  },
+  "tags": {
+    "addr:postcode": "110067",
+    "addr:street": "Jawaharlal Nehru University",
+    "building": "yes",
+    "ele": "3",
+    "name": "Yamuna Hostel (Women's)",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 340402608,
+  "center": {
+    "lat": 28.5459670,
+    "lon": 77.1641427
+  },
+  "tags": {
+    "addr:street": "Jawaharlal Nehru University",
+    "building": "yes",
+    "ele": "3",
+    "name": "Sabarmati Hostel (Co-Ed)",
+    "operator": "Jawaharlal Nehru University",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 350751627,
+  "center": {
+    "lat": 28.5441713,
+    "lon": 77.1613673
+  },
+  "tags": {
+    "designation": "Hostel",
+    "name": "Mahi-Mandavi Hostel",
+    "source": "JNU",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 350751659,
+  "center": {
+    "lat": 28.5466727,
+    "lon": 77.1649849
+  },
+  "tags": {
+    "building": "yes",
+    "check_date": "2026-03-07",
+    "name": "Narmada Hostel",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 350751676,
+  "center": {
+    "lat": 28.5423181,
+    "lon": 77.1600327
+  },
+  "tags": {
+    "designation": "Hostel",
+    "name": "Chandrabhaga Hostel",
+    "source": "JNU",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 350751687,
+  "center": {
+    "lat": 28.5436822,
+    "lon": 77.1622482
+  },
+  "tags": {
+    "designation": "hostel",
+    "name": "Koyna Hostel",
+    "source": "JNU",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 350751697,
+  "center": {
+    "lat": 28.5436515,
+    "lon": 77.1602315
+  },
+  "tags": {
+    "designation": "Hostel",
+    "name": "Lohit Hostel",
+    "source": "JNU",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 350751702,
+  "center": {
+    "lat": 28.5425770,
+    "lon": 77.1614239
+  },
+  "tags": {
+    "designation": "hostel",
+    "name": "Shipra Hostel",
+    "source": "JNU",
+    "tourism": "hostel"
+  }
+},
+{
+  "type": "way",
+  "id": 351086004,
+  "center": {
+    "lat": 28.5551375,
+    "lon": 77.1762042
+  },
+  "tags": {
+    "building": "commercial",
+    "name": "B Block Market"
+  }
+},
+{
+  "type": "way",
+  "id": 358870961,
+  "center": {
+    "lat": 28.5487199,
+    "lon": 77.1834892
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "4",
+    "name": "Aravali Hostel",
+    "toilets:wheelchair": "yes",
+    "tourism": "hostel",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 471472769,
+  "center": {
+    "lat": 28.5220444,
+    "lon": 77.1786943
+  },
+  "tags": {
+    "name": "Tank",
+    "natural": "water",
+    "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 479830731,
+  "center": {
+    "lat": 28.5472193,
+    "lon": 77.1686074
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "JNU Staff Quarters"
+  }
+},
+{
+  "type": "way",
+  "id": 510367279,
+  "center": {
+    "lat": 28.5494682,
+    "lon": 77.1849708
+  },
+  "tags": {
+    "amenity": "bicycle_parking",
+    "bicycle_parking": "informal",
+    "capacity": "100",
+    "covered": "yes",
+    "name": "IIT - Kumaon Hostel West",
+    "operator": "IIT Delhi"
+  }
+},
+{
+  "type": "way",
+  "id": 543282135,
+  "center": {
+    "lat": 28.5492821,
+    "lon": 77.1855177
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Kumaon Hostel",
+    "tourism": "hostel",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 624110539,
+  "center": {
+    "lat": 28.5538458,
+    "lon": 77.1779636
+  },
+  "tags": {
+    "landuse": "commercial",
+    "name": "Kartar Singh Market"
+  }
+},
+{
+  "type": "way",
+  "id": 624110540,
+  "center": {
+    "lat": 28.5544979,
+    "lon": 77.1773726
+  },
+  "tags": {
+    "building": "commercial",
+    "name": "A Block Market"
+  }
+},
+{
+  "type": "way",
+  "id": 719971539,
+  "center": {
+    "lat": 28.5577176,
+    "lon": 77.1551144
+  },
+  "tags": {
+    "access": "private",
+    "highway": "residential",
+    "name": "Paschimi Marg",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1074690869,
+  "center": {
+    "lat": 28.5600769,
+    "lon": 77.1545254
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Paschimi Marg",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1385697211,
+  "center": {
+    "lat": 28.5497154,
+    "lon": 77.1840998
+  },
+  "tags": {
+    "air_conditioning": "yes",
+    "bar": "no",
+    "female": "no",
+    "male": "yes",
+    "name": "Jwalamukhi Hostel",
+    "operator": "Indian Institute of Technology Delhi",
+    "smoking": "no",
+    "start_date": "1965",
+    "swimming_pool": "no",
+    "tourism": "hostel",
+    "website": "https://bhm.iitd.ac.in/hostel/jwalamukhi/"
+  }
+},
+{
+  "type": "relation",
+  "id": 3775737,
+  "center": {
+    "lat": 28.5552763,
+    "lon": 77.1618821
+  },
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "landuse": "residential",
+    "name": "Government Quarters",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 4830573,
+  "center": {
+    "lat": 28.5492121,
+    "lon": 77.1690497
+  },
+  "tags": {
+    "addr:postcode": "110067",
+    "addr:street": "Jawaharlal Nehru University",
+    "building": "yes",
+    "ele": "3",
+    "name": "Ganga Hostel (Women's)",
+    "operator": "Jawaharlal Nehru University",
+    "tourism": "hostel",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 5247062,
+  "center": {
+    "lat": 28.5448413,
+    "lon": 77.1625755
+  },
+  "tags": {
+    "addr:street": "Jawaharlal Nehru University",
+    "building": "yes",
+    "ele": "3",
+    "name": "Tapti Hostel (Co-Ed)",
+    "operator": "Jawaharlal Nehru University",
+    "tourism": "hostel",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 5247067,
+  "center": {
+    "lat": 28.5436515,
+    "lon": 77.1602315
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "2",
+    "name": "Lohit Hostel",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 5250749,
+  "center": {
+    "lat": 28.5424425,
+    "lon": 77.1666262
+  },
+  "tags": {
+    "building": "yes",
+    "name": "JNU Administrative Building",
+    "office": "government",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 7919677,
+  "center": {
+    "lat": 28.5895903,
+    "lon": 77.2020926
+  },
+  "tags": {
+    "fixme": "Route incomplete",
+    "fixme_1": "Route deduced from stops, needs to be surveyed",
+    "from": "Mori Gate",
+    "name": "621: Mori Gate -> Poorvanchal Hostel",
+    "note": "Another destination I've seen - \"Munirka\"",
+    "public_transport:version": "2",
+    "ref": "621",
+    "route": "bus",
+    "to": "Poorvanchal Hostel",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 7931521,
+  "center": {
+    "lat": 28.5917713,
+    "lon": 77.2020189
+  },
+  "tags": {
+    "fixme": "Route incomplete",
+    "fixme_1": "Route deduced from stops, needs to be surveyed",
+    "from": "Poorvanchal Hostel",
+    "name": "621: Poorvanchal Hostel -> Mori Gate",
+    "operator": "Delhi Transport Corporation",
+    "public_transport:version": "2",
+    "ref": "621",
+    "route": "bus",
+    "to": "Mori Gate",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 8011656,
+  "center": {
+    "lat": 28.5878515,
+    "lon": 77.1937856
+  },
+  "tags": {
+    "name": "615: Minto Road → Poorvanchal Hostel",
+    "operator": "Delhi Transport Corporation",
+    "public_transport:version": "2",
+    "ref": "615",
+    "route": "bus",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 8013624,
+  "center": {
+    "lat": 28.5874570,
+    "lon": 77.1918193
+  },
+  "tags": {
+    "name": "615: Poorvanchal Hostel → Minto Road",
+    "operator": "Delhi Transport Corporation",
+    "public_transport:version": "2",
+    "ref": "615",
+    "route": "bus",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 8418593,
+  "center": {
+    "lat": 28.5827275,
+    "lon": 77.2044940
+  },
+  "tags": {
+    "from": "Mehrauli",
+    "name": "505: Mehrauli -> Kamla Market",
+    "operator": "Delhi Transport Corporation",
+    "public_transport:version": "2",
+    "ref": "505",
+    "route": "bus",
+    "to": "Kamla Market",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 10803129,
+  "center": {
+    "lat": 28.5836602,
+    "lon": 77.2047646
+  },
+  "tags": {
+    "from": "Kamla Market",
+    "name": "505: Kamla Market -> Mehrauli",
+    "operator": "Delhi Transport Corporation",
+    "public_transport:version": "2",
+    "ref": "505",
+    "route": "bus",
+    "to": "Mehrauli",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 20160869,
+  "center": {
+    "lat": 28.5503670,
+    "lon": 77.1693627
+  },
+  "tags": {
+    "addr:postcode": "110067",
+    "building": "residential",
+    "name": "Staff Quarters, JNU",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

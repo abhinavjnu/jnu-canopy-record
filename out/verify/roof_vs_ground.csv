@@ -1,0 +1,52 @@
+id,verdict,kind,change,center_on_bldg,bldg_frac,dist_m,title
+V001,plausible,admin,new_paved_or_tiles,False,0.0,99.0,Admin block: east turnaround widened into woodland edge
+V003,plausible,admin,new_bare_ground,False,0.21,3.5,Admin block: opening beside the old parking
+V008,confirmed,admin,new_structure,False,0.0,99.0,Shed built in woodland beside the residential row west of th
+V015,plausible,hostel,new_structure,False,0.0,20.5,Kaveri Hostel: tarp shed against the wall
+V016,confirmed,hostel,new_bare_ground,False,0.02,8.1,Hostel SW entrance: hedges and green apron cleared
+V018,plausible,hostel,tree_removed,False,0.0,4.7,Hostel courtyard north exit: canopy replaced by roof/parking
+V026,plausible,hostel,new_bare_ground,True,0.31,0.8,Staff-quarters row near Yamuna: trees between houses replace
+V032,confirmed,hostel,new_structure,True,1.0,0.0,Tarp shed in the staff-quarters row near Yamuna
+V033,confirmed,hostel,new_structure,True,0.49,0.0,Tapti Hostel: NW wing end built over canopy
+V036,confirmed,hostel,new_bare_ground,False,0.08,5.1,Tapti Hostel: clearing on the west side
+V039,confirmed,housing,new_structure,True,0.36,0.0,Poorvanchal house: shed extension over tree cover
+V040,plausible,housing,tree_removed,False,0.25,2.0,Poorvanchal: canopy at a building edge replaced by open surf
+V041,plausible,housing,new_bare_ground,True,0.49,0.0,Poorvanchal: wing and edge canopy replaced by open ground
+V049,confirmed,housing,tree_removed,True,0.65,0.0,Poorvanchal bungalow: canopy on the north side cleared
+V050,confirmed,housing,new_structure,True,0.27,0.2,Poorvanchal house: large tarp sheds added
+V053,plausible,housing,tree_removed,False,0.0,99.0,Poorvanchal: small opening in canopy
+V057,confirmed,housing,new_structure,True,0.3,0.0,New residential block in woodland west of the Kaveri water t
+V058,plausible,housing,new_bare_ground,False,0.04,6.3,new bare ground
+V062,plausible,housing,parking,False,0.0,9.3,parking
+V063,plausible,housing,new_bare_ground,True,0.22,0.0,Near Kaveri: small structure and trees replaced by bare grou
+V066,plausible,housing,new_bare_ground,False,0.22,2.8,new bare ground
+V067,plausible,housing,new_bare_ground,False,0.0,99.0,new bare ground
+V070,confirmed,housing,new_structure,False,0.0,99.0,Staff-quarters row near Yamuna: second tarp structure
+V071,plausible,housing,tree_removed,True,0.65,0.0,Staff-quarters area: canopy between buildings cleared
+V076,plausible,housing,tree_removed,False,0.0,6.8,Paschimabad row houses: courtyard vegetation cleared
+V077,confirmed,housing,new_structure,True,0.51,0.0,Paschimabad housing: large tarp structure added
+V083,plausible,housing,new_structure,True,1.0,0.0,new structure
+V084,plausible,housing,tree_removed,False,0.0,16.1,Paschimabad: forest edge north of the track cleared
+V085,confirmed,housing,new_bare_ground,False,0.0,9.3,Paschimabad: shrubs and edge trees cleared at a road bend
+V087,plausible,housing,parking,False,0.0,8.3,Uttarakhand houses: verge used as parking
+V089,plausible,housing,new_structure,False,0.02,2.7,new structure
+V090,plausible,housing,new_bare_ground,False,0.0,99.0,Woodland near Brahmaputra Hostel: canopy opening
+V091,plausible,housing,tree_removed,True,0.39,0.0,tree removed
+V097,plausible,housing,new_bare_ground,False,0.0,99.0,new bare ground
+V098,plausible,housing,new_bare_ground,False,0.0,99.0,new bare ground
+V101,plausible,housing,tree_removed,True,0.24,0.5,NE staff quarters: crown over a block removed
+V103,confirmed,housing,new_structure,True,0.43,0.3,Poorvanchal bungalow: tarp shed over former tree cover
+V106,plausible,housing,tree_removed,False,0.0,99.0,Poorvanchal bungalows: crown on the south side removed
+V107,plausible,housing,new_bare_ground,False,0.0,99.0,Poorvanchal bungalows: clearing at the west edge
+V117,plausible,market,new_structure,False,0.0,99.0,new structure
+V118,plausible,road,shrubs_cleared,False,0.0,5.3,Near the Main Gate: bushes beside the gatehouse cleared
+V120,plausible,road,new_structure,True,0.59,0.0,new structure
+V121,plausible,road,new_structure,True,0.68,0.0,new structure
+V122,plausible,road,new_bare_ground,False,0.06,3.5,new bare ground
+V124,plausible,road,tree_removed,True,0.79,0.0,Near Narmada Hostel: crown beside the parking removed
+V125,plausible,road,new_structure,True,0.91,0.0,new structure
+M01,confirmed,admin,parking,False,0.0,99.0,Parking beside the Kaveri water tank
+M02,confirmed,hostel,new_structure,True,0.53,0.0,Barak Hostel built on wooded land
+M03,confirmed,jungle,new_bare_ground,False,0.0,99.0,Woodland clearing in the south of campus
+M04,confirmed,hostel,new_structure,True,0.96,0.0,Kaveri Hostel east wing: tarp structure at the SW end
+M05,confirmed,hostel,new_paved_or_tiles,True,0.53,0.0,Tapti Hostel: SW corner paved over

@@ -1,0 +1,40 @@
+# Keep only: site/, scripts/, small inputs in data/, verdict tables in out/verify/, docs.
+
+/.venv/
+__pycache__/
+*.pyc
+*.log
+*.failed
+.env
+.env.*
+
+*.qgz~
+*.qgs~
+
+# data: keep only the small inputs the scripts read
+/data/*
+!/data/jnu_boundary.gpkg
+!/data/zones.gpkg
+!/data/user_zones.gpkg
+!/data/ms_buildings.gpkg
+!/data/osm_buildings.gpkg
+!/data/osm_landuse.gpkg
+!/data/osm_roads.gpkg
+!/data/housing_candidates.gpkg
+!/data/osm_names.json
+!/data/osm_roads.json
+!/data/osm_staffq_rel.json
+!/data/wayback.json
+!/data/wayback_distinct.json
+
+# outputs: keep only the verification trail
+/out/*
+!/out/verify/
+/out/verify/*.png
+/out/verify/data_before_roof.json
+!/out/gemini/
+/out/gemini/*
+!/out/gemini/changes.csv
+
+# exploratory scripts not used for the published results
+/scripts/_explore/

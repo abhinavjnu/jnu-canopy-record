@@ -1,0 +1,126 @@
+vid,verdict,my_note,title
+V001,confirmed,"Edge canopy at the east turnaround of the Admin block in 2017 is open soil in 2025.",Admin block: east turnaround widened into woodland edge
+V002,confirmed,"Hedges and shrubs along the driveway in 2017 are a large open earth area in 2025.",Admin block: shrubs and hedges cleared south of the turnaround
+V003,plausible,"Some opening west of the canopy next to the old parking; most of the circled canopy remains.",Admin block: opening beside the old parking
+V004,rejected,"The roof may have been hidden by canopy in 2017; cannot separate a new extension from viewing angle.",
+V005,dup:M01,"Part of the measured tank-side parking (M01).",
+V006,dup:M01,"Part of the measured tank-side parking (M01).",
+V007,dup:M01,"Part of the measured tank-side parking (M01).",
+V008,confirmed,"A small blue-grey shed now stands where 2017 shows tree shade next to the residential row.",Shed built in woodland beside the residential row west of the water tank
+V009,rejected,"Residential row; the difference is mostly viewing angle.",
+V010,dup:M02,"Barak Hostel construction (M02).",
+V011,dup:M02,"Barak Hostel construction (M02).",
+V012,dup:M02,"Barak Hostel construction (M02).",
+V013,dup:M02,"Barak Hostel construction (M02).",
+V014,rejected,"Blue roof or tarp over a building that already existed; not a vegetation change.",
+V015,plausible,"Small blue tarp structure against the Kaveri wall where 2017 shows shade and canopy.",Kaveri Hostel: tarp shed against the wall
+V016,confirmed,"Hedges and the green apron at the hostel's SW entrance in 2017 are bare reddish ground in 2025.",Hostel SW entrance: hedges and green apron cleared
+V017,rejected,"Alignment failed (the 2017 crop shows Nelson Mandela Marg); cannot compare.",
+V018,plausible,"Canopy at the courtyard's north exit replaced by a roof and a parked car; viewing angle may contribute.",Hostel courtyard north exit: canopy replaced by roof/parking
+V019,rejected,"Building and open ground look much the same on both dates.",
+V020,rejected,"Building and open ground look much the same on both dates.",
+V021,rejected,"The tree is still there in 2025.",
+V022,dup:M02,"Barak Hostel construction (M02).",
+V023,dup:M02,"Barak Hostel construction (M02).",
+V024,dup:M02,"Barak Hostel construction (M02).",
+V025,rejected,"Alignment unreliable in this crop.",
+V026,confirmed,"In 2017 a row of small dark-roofed houses stood among trees on this NW-SE line. By 2025 a continuous light-coloured structure or paved strip runs along it, over the gaps that held tree canopy. Next to the JNU Staff Quarters / Yamuna Hostel area.",Staff-quarters row near Yamuna: trees between houses replaced by a continuous structure
+V027,dup:V026,"Same change as V026.",
+V028,dup:V026,"Same change as V026.",
+V029,dup:V026,"Same change as V026.",
+V030,dup:V026,"Same change as V026.",
+V031,dup:V026,"Same change as V026.",
+V032,confirmed,"Blue tarp shed with a small clearing next to it, where 2017 shows tree canopy (same residential row as V026).",Tarp shed in the staff-quarters row near Yamuna
+V033,confirmed,"A new terrace or extension at the NE end of Tapti's NW wing, where 2017 shows canopy.",Tapti Hostel: NW wing end built over canopy
+V034,confirmed,"A new concrete terrace or extension at the NE end of Tapti's NE wing, where 2017 shows canopy.",Tapti Hostel: NE wing end built over canopy
+V035,dup:M05,"Same as M05 (Tapti SW corner).",
+V036,confirmed,"Canopy west of Tapti (a car parked under it in 2017) is a reddish bare clearing in 2025.",Tapti Hostel: clearing on the west side
+V037,confirmed,"Canopy south of Tapti is an elongated strip of open ground in 2025.",Tapti Hostel: open strip on the south side
+V038,rejected,"The courtyard tree is still there in 2025.",
+V039,confirmed,"Blue-grey shed extension on a Poorvanchal house, over ground that had trees in 2017.",Poorvanchal house: shed extension over tree cover
+V040,plausible,"Canopy at the building's north edge is a tan open surface in 2025; it could also be the building's own resurfaced roof.",Poorvanchal: canopy at a building edge replaced by open surface
+V041,plausible,"A dark-roofed wing under canopy in 2017 is pale open ground in 2025; could be demolition or a roof change.",Poorvanchal: wing and edge canopy replaced by open ground
+V042,rejected,"Aruna Asaf Ali Marg (public road outside campus); the off-nadir 2025 view made the road surface look like cleared ground.",
+V043,rejected,"Aruna Asaf Ali Marg (public road outside campus); the off-nadir 2025 view made the road surface look like cleared ground.",
+V044,rejected,"Aruna Asaf Ali Marg (public road outside campus); the off-nadir 2025 view made the road surface look like cleared ground.",
+V045,rejected,"Aruna Asaf Ali Marg (public road outside campus); the off-nadir 2025 view made the road surface look like cleared ground.",
+V046,rejected,"Aruna Asaf Ali Marg (public road outside campus); the off-nadir 2025 view made the road surface look like cleared ground.",
+V047,rejected,"Aruna Asaf Ali Marg (public road outside campus); the off-nadir 2025 view made the road surface look like cleared ground.",
+V048,rejected,"Aruna Asaf Ali Marg (public road outside campus); the off-nadir 2025 view made the road surface look like cleared ground.",
+V049,confirmed,"Canopy north of a Poorvanchal bungalow in 2017 is tan bare ground in 2025.",Poorvanchal bungalow: canopy on the north side cleared
+V050,confirmed,"Large blue tarp sheds cover the NE corner of a Poorvanchal house where 2017 shows tree canopy and a small yard.",Poorvanchal house: large tarp sheds added
+V051,rejected,"The tree inside the Poorvanchal depot lot is still there in 2025.",
+V052,confirmed,"Trees with a footpath through them in 2017 are a bright circular bare clearing in 2025, near Brahmaputra Hostel.",Near Brahmaputra Hostel: circular clearing in tree cover
+V053,plausible,"A small (about 6 m) circular opening in otherwise continuous canopy.",Poorvanchal: small opening in canopy
+V054,rejected,"The edge of the depot lot looks about the same on both dates.",
+V055,rejected,"Main road at Godavari bus stop. The pink-tan strip is the existing tiled footpath or road, already present in the July 2014 Street View; the off-nadir 2025 view hides the road.",
+V056,rejected,"Same as V055.",
+V057,plausible,"A large light-roofed block in 2025 at a spot that shows canopy in 2017, SW of the residential row west of the water tank. Check the timeline: it could be new construction or a roof hidden by canopy in 2017.",Residential row west of the water tank: new block where canopy stood
+V058,plausible,"A reddish earth strip along the SW edge of the same block (see V057).",
+V059,dup:V008,"Same shed as V008.",
+V060,dup:M01,"Tank-side parking (M01).",
+V061,dup:M01,"Tank-side parking (M01).",
+V062,plausible,"Two cars parked on a widened dusty apron next to the block in V057.",
+V063,plausible,"Near Kaveri: a small roof among trees in 2017 is pale bare ground in 2025.",Near Kaveri: small structure and trees replaced by bare ground
+V064,dup:M04,"The blue tarp structure at Kaveri's east-wing SW end is clearly visible (M04).",
+V065,confirmed,"A roadside turnout near KC Market has spread into the woodland edge as a large bare area (a car parked on it in 2025).",Near KC Market: roadside turnout widened into woodland
+V066,plausible,"Vegetation south of a building wing is open ground in 2025.",
+V067,plausible,"An oblong opening already existed in 2017; in 2025 it is larger and reddish.",
+V068,rejected,"The canopy is still there in 2025.",
+V069,dup:V032,"Same tarp shed as V032.",
+V070,confirmed,"Another blue tarp structure next to a building in the staff-quarters row near Yamuna, where 2017 shows canopy.",Staff-quarters row near Yamuna: second tarp structure
+V071,confirmed,"A dense canopy patch between buildings in 2017 is dark bare or paved ground in 2025 (staff-quarters area).",Staff-quarters area: canopy between buildings cleared
+V072,dup:V026,"Same row as V026.",
+V073,rejected,"The row block is still standing in 2025.",
+V074,rejected,"Outside the campus boundary (Nelson Mandela Marg side).",
+V075,rejected,"Outside the campus boundary (Nelson Mandela Marg side).",
+V076,plausible,"Courtyard vegetation between houses in 2017 is a brown open patch in 2025 (Paschimabad row houses).",Paschimabad row houses: courtyard vegetation cleared
+V077,confirmed,"A large blue tarp structure covers the NE corner of a Paschimabad housing block, where 2017 shows the block among trees.",Paschimabad housing: large tarp structure added
+V078,rejected,"Outside the campus boundary (footbridge over Nelson Mandela Marg).",
+V079,rejected,"Outside the campus boundary (footbridge over Nelson Mandela Marg).",
+V080,rejected,"28 m from the boundary and the crop alignment is uncertain.",
+V081,rejected,"Road area; the difference comes from the viewing angle.",
+V082,rejected,"A green net or court covering in 2017 has been removed; this is not tree loss.",
+V083,plausible,"Small blue tarp at the edge of a yard.",
+V084,confirmed,"The forest edge north of a dirt track (Paschimabad) has been cut back into a wide bare clearing.",Paschimabad: forest edge north of the track cleared
+V085,confirmed,"Shrubs and edge trees at a road bend (Paschimabad row houses) are a large bare clearing in 2025.",Paschimabad: shrubs and edge trees cleared at a road bend
+V086,rejected,"A building was demolished; not tree loss.",
+V087,plausible,"Four cars now park on a dirt strip at the road edge (Uttarakhand north houses).",Uttarakhand houses: verge used as parking
+V088,confirmed,"A dense crown over a house in 2017 is gone in 2025 and the whole roof is exposed: a tree removed or heavily lopped (Uttarakhand north houses).",Uttarakhand house: crown over the roof removed or lopped
+V089,plausible,"A grey-roofed shed at the end of a building (Uttarakhand north houses).",
+V090,confirmed,"An opening of about 10 m with reddish bare soil in woodland near Brahmaputra Hostel, where 2017 shows continuous canopy.",Woodland near Brahmaputra Hostel: canopy opening
+V091,plausible,"Some open ground at the hostel's SW corner where 2017 shows canopy.",
+V092,rejected,"The courtyard canopy is still there in 2025.",
+V093,rejected,"The courtyard canopy is still there in 2025.",
+V094,rejected,"A dark crown is still at that spot in 2025.",
+V095,rejected,"The hostel buildings are still there; only the roof colour differs.",
+V096,rejected,"Canopy is still there in 2025.",
+V097,plausible,"A structure among trees in 2017 (near Brahmaputra) is a bright strip in 2025.",
+V098,plausible,"A small vegetated spot is bare ground with a parked car in 2025 (Poorvanchal).",
+V099,confirmed,"Canopy and undergrowth at the SE end of a staff-quarters row (NE cluster) are bright bare ground in 2025.",NE staff quarters: SE end of the row cleared
+V100,confirmed,"A continuous pale strip now runs along the NE staff-quarters row over gaps that had canopy in 2017 (same pattern as V026).",NE staff quarters: strip along the row replacing canopy
+V101,confirmed,"A dense crown over a block in the NE staff quarters is gone in 2025: the roof is exposed and the ground next to it is bare.",NE staff quarters: crown over a block removed
+V102,dup:V101,"Tarp shed next to the same block (V101).",
+V103,confirmed,"A blue tarp shed is built against a Poorvanchal bungalow where 2017 shows trees and bushes.",Poorvanchal bungalow: tarp shed over former tree cover
+V104,dup:V103,"Same shed as V103.",
+V105,dup:V103,"Same shed as V103.",
+V106,confirmed,"A crown south of the Poorvanchal bungalows in 2017 is reddish bare soil in 2025.",Poorvanchal bungalows: crown on the south side removed
+V107,confirmed,"Canopy near a path at the west edge of the Poorvanchal bungalows is a reddish bare clearing in 2025.",Poorvanchal bungalows: clearing at the west edge
+V108,confirmed,"Dense canopy in 2017 is a circular reddish bare clearing in 2025, inside the Poorvanchal bungalow area.",Poorvanchal bungalows: circular clearing in dense canopy
+V109,confirmed,"Canopy next to where two cars were parked in 2017 is a large circular bare clearing in 2025, suggesting parking spread into woodland.",Poorvanchal bungalows: parking spot grown into a large clearing
+V110,dup:V103,"Same shed as V103.",
+V111,confirmed,"A grassy courtyard with border shrubs in 2017 is dry bare ground with parked cars in 2025 (Uttarakhand north houses).",Uttarakhand houses: courtyard lawn and shrubs turned into parking
+V112,dup:V111,"Same courtyard as V111.",
+V113,dup:V065,"Same turnout as V065.",
+V114,rejected,"Likely the road surface seen through the off-nadir 2025 view.",
+V115,rejected,"Likely the road surface seen through the off-nadir 2025 view.",
+V116,rejected,"A striped shed was removed; not tree loss.",
+V117,plausible,"A small pad north of the KC open-air theatre.",
+V118,plausible,"Bushes next to the gatehouse near the Main Gate are tan ground in 2025; close to the boundary.",Near the Main Gate: bushes beside the gatehouse cleared
+V119,dup:V111,"Same courtyard as V111.",
+V120,plausible,"A grey-roofed shed over a lane gap between houses.",
+V121,plausible,"A light-coloured shed or slab at the tree-line edge (Uttarakhand houses).",
+V122,plausible,"A green garden plot south of a building in 2017 is pale bare ground in 2025.",
+V123,confirmed,"A shrub and low-tree cluster at the edge of an open area near Ganga Dhaba / JNU Quarters is bare tan ground in 2025.",Near Ganga Dhaba: shrub cluster at the clearing edge removed
+V124,confirmed,"A crown south of the cars parked in 2017 (near Narmada / Godavari) is gone, leaving open ground.",Near Narmada Hostel: crown beside the parking removed
+V125,plausible,"A flat roof at the end of a building where 2017 shows canopy; the viewing angle may contribute (near Godavari).",
